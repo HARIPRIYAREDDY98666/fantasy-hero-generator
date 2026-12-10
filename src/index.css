@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #0d0907;
+    color: #e6ded2;
+    overflow-x: hidden;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-cinzel-decorative {
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+}
+
+.font-uncial {
+  font-family: 'Uncial Antiqua', 'Cinzel', cursive, serif;
+}
+
+.font-medieval {
+  font-family: 'MedievalSharp', cursive, serif;
+}
+
+.font-crimson {
+  font-family: 'Crimson Pro', Georgia, serif;
+}
+
+/* Ancient Alchemist's Workbench Texture */
+.workbench-bg {
+  background-color: #0d0907;
+  background-image:
+    /* Candlelight ambient glows */
+    radial-gradient(circle at 18% 15%, rgba(217, 119, 6, 0.16) 0%, transparent 40%),
+    radial-gradient(circle at 82% 20%, rgba(180, 83, 9, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 50% 65%, rgba(13, 148, 136, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 50% 0%, rgba(205, 127, 50, 0.12) 0%, transparent 60%),
+    /* Aged Wood Plank Grain Texture */
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.012) 0px,
+      rgba(255, 255, 255, 0.012) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.25) 0px,
+      rgba(0, 0, 0, 0.25) 120px,
+      rgba(40, 24, 14, 0.4) 121px,
+      rgba(15, 10, 7, 0.8) 124px
+    ),
+    /* Deep Walnut Base */
+    linear-gradient(180deg, #120c08 0%, #0d0907 50%, #080605 100%);
+  background-attachment: fixed;
+}
+
+/* Antique Gold Metallic Text & Border Accents */
+.text-antique-gold {
+  color: #dfb76c;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9), 0 0 16px rgba(212, 175, 55, 0.35);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #fff2a3 0%, #d4af37 45%, #aa771c 80%, #f6d860 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.8));
+}
+
+.text-bronze-gradient {
+  background: linear-gradient(135deg, #e9c19b 0%, #cd7f32 50%, #8c5523 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Alchemist Parchment / Grimoire Slab */
+.alchemist-card {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.05) 0%, transparent 70%),
+    linear-gradient(180deg, #1a130e 0%, #150f0b 60%, #110c08 100%);
+  border: 1px solid rgba(180, 115, 50, 0.35);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 230, 150, 0.1),
+    inset 0 0 20px rgba(0, 0, 0, 0.6),
+    0 12px 35px rgba(0, 0, 0, 0.7);
+}
+
+/* Brass Rivet Element */
+.brass-rivet {
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 35%, #fef08a 0%, #b45309 60%, #451a03 100%);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.8), inset 0 1px 1px rgba(255, 255, 255, 0.5);
+  border: 1px solid #78350f;
+}
+
+/* Alchemist Transmutation Seal Button */
+.transmute-btn {
+  background: linear-gradient(180deg, #f59e0b 0%, #d97706 40%, #b45309 85%, #78350f 100%);
+  border: 1px solid #fef08a;
+  box-shadow:
+    0 2px 0 #451a03,
+    0 6px 20px rgba(180, 83, 9, 0.4),
+    inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.transmute-btn:hover {
+  background: linear-gradient(180deg, #fbbf24 0%, #f59e0b 40%, #c2410c 85%, #9a3412 100%);
+  box-shadow:
+    0 2px 0 #451a03,
+    0 8px 25px rgba(245, 158, 11, 0.55),
+    inset 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+.transmute-btn:active {
+  transform: translateY(2px);
+  box-shadow:
+    0 0 0 #451a03,
+    0 3px 10px rgba(180, 83, 9, 0.3),
+    inset 0 2px 4px rgba(0, 0, 0, 0.4);
+}
